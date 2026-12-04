@@ -1,0 +1,6 @@
+{
+  "name": "SPPyntex",
+  "description": "SPPyntex is an independent technology initiative and digital solutions studio founded by Safal Panta, exploring web development, AI automation, and cybersecurity education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
